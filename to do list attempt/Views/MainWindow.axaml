@@ -1,0 +1,43 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="using:to_do_list_attempt.ViewModels"
+        xmlns:m="using:to_do_list_attempt.Models"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="350" d:DesignHeight="450"
+        x:Class="to_do_list_attempt.Views.MainWindow"
+        x:DataType="vm:MainViewModel"
+        Icon="/Assets/avalonia-logo.ico"
+        Title="to do list attempt">
+
+    <DockPanel>
+        <Button 
+            Margin="12"
+            DockPanel.Dock="Right"
+            VerticalAlignment="Top"
+            Command="{Binding AddTaskCommand}">
+            Add Task
+        </Button>
+
+        <ItemsControl ItemsSource="{Binding Tasks}">
+            <ItemsControl.ItemTemplate>
+                <DataTemplate x:DataType="m:ToDoItem">
+                    <Grid ColumnDefinitions="*, Auto">
+
+                        <CheckBox Grid.Column="1"
+                                  Command="{Binding $parent[ItemsControl].((vm:MainViewModel)DataContext).RemoveTaskCommand}"
+                                  CommandParameter="{Binding}">
+                            
+                        </CheckBox>
+
+                        <TextBox Grid.Column="0"
+                                 Text="{Binding Title}"
+                                 PlaceholderText="What needs to be done?"/>
+
+                    </Grid>
+                </DataTemplate>
+            </ItemsControl.ItemTemplate>
+        </ItemsControl>
+    </DockPanel>
+
+</Window>
