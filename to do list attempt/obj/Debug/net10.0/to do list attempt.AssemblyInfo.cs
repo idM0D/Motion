@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("to do list attempt")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ec39172c64e0eb9f469a26a96b3cde82991eb318")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7bff63ed6c4d79561ae5e3b4d350b7ffaaaf99de")]
 [assembly: System.Reflection.AssemblyProductAttribute("to do list attempt")]
 [assembly: System.Reflection.AssemblyTitleAttribute("to do list attempt")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

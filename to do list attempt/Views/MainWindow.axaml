@@ -11,6 +11,12 @@
         Title="to do list attempt">
 
     <DockPanel>
+        <Border Margin="20"
+                Background="LightBlue"
+                CornerRadius="7"
+                DockPanel.Dock="Top">
+        </Border>
+
         <Button 
             Margin="12"
             DockPanel.Dock="Right"

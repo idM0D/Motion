@@ -16,5 +16,5 @@ public partial class MainViewModel : ViewModelBase
 
     //command to remove item to list
     [RelayCommand]
-    private void RemoveTask() => Tasks.Remove(new ToDoItem());
+    private void RemoveTask(ToDoItem Task) => Tasks.Remove(Task);
 }

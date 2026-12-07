@@ -1679,11 +1679,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\ASUS TUF\\Documents\\GitHub\\Motion\\purple vs\\to do list attempt\\to do list attempt.csproj",
+      "projectUniqueName": "C:\\Users\\ASUS TUF\\Documents\\GitHub\\Motion\\to do list attempt\\to do list attempt.csproj",
       "projectName": "to do list attempt",
-      "projectPath": "C:\\Users\\ASUS TUF\\Documents\\GitHub\\Motion\\purple vs\\to do list attempt\\to do list attempt.csproj",
+      "projectPath": "C:\\Users\\ASUS TUF\\Documents\\GitHub\\Motion\\to do list attempt\\to do list attempt.csproj",
       "packagesPath": "C:\\Users\\ASUS TUF\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\ASUS TUF\\Documents\\GitHub\\Motion\\purple vs\\to do list attempt\\obj\\",
+      "outputPath": "C:\\Users\\ASUS TUF\\Documents\\GitHub\\Motion\\to do list attempt\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files\\dotnet\\sdk\\NuGetFallbackFolder"
