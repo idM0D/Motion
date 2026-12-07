@@ -9,7 +9,7 @@ build_property.AvaloniaNameGeneratorAttachDevTools = true
 build_property.AvaloniaUseCompiledBindingsByDefault = true
 build_property.AvaloniaMainPackageVersion = 12.1.2
 build_property.AvaloniaPreviewerNetCoreToolPath = C:\Users\ASUS TUF\.nuget\packages\avalonia\12.1.2\buildTransitive\\..\tools\net8.0\designer\Avalonia.Designer.HostApp.dll
-build_property.AvaloniaResourcePaths = C:\Users\ASUS TUF\Documents\GitHub\to do list attempt_test\Assets\avalonia-logo.ico,C:\Users\ASUS TUF\Documents\GitHub\to do list attempt_test\App.axaml,C:\Users\ASUS TUF\Documents\GitHub\to do list attempt_test\Views\MainWindow.axaml
+build_property.AvaloniaResourcePaths = C:\Users\ASUS TUF\Documents\GitHub\Motion\purple vs\to do list attempt\Assets\avalonia-logo.ico,C:\Users\ASUS TUF\Documents\GitHub\Motion\purple vs\to do list attempt\App.axaml,C:\Users\ASUS TUF\Documents\GitHub\Motion\purple vs\to do list attempt\Views\MainWindow.axaml
 build_property.MvvmToolkitEnableINotifyPropertyChangingSupport = true
 build_property._MvvmToolkitIsUsingWindowsRuntimePack = false
 build_property.CsWinRTComponent = 
@@ -27,14 +27,14 @@ build_property.EnforceExtendedAnalyzerRules =
 build_property.EntryPointFilePath = 
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = to_do_list_attempt
-build_property.ProjectDir = C:\Users\ASUS TUF\Documents\GitHub\to do list attempt_test\
+build_property.ProjectDir = C:\Users\ASUS TUF\Documents\GitHub\Motion\purple vs\to do list attempt\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.EffectiveAnalysisLevelStyle = 10.0
 build_property.EnableCodeStyleSeverity = 
 
-[C:/Users/ASUS TUF/Documents/GitHub/to do list attempt_test/App.axaml]
+[C:/Users/ASUS TUF/Documents/GitHub/Motion/purple vs/to do list attempt/App.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
 
-[C:/Users/ASUS TUF/Documents/GitHub/to do list attempt_test/Views/MainWindow.axaml]
+[C:/Users/ASUS TUF/Documents/GitHub/Motion/purple vs/to do list attempt/Views/MainWindow.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
